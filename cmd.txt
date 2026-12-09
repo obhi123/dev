@@ -49,3 +49,8 @@ kubectl get deployments
 kubectl get pods
 kubectl get endpointslices -l kubernetes.io/service-name=web-app-service
 
+
+
+docker run -d -p 5000:5000 --restart=always --name local-registry registry:2
+
+docker pull localhost:5000/image_name : build number
